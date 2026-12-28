@@ -17,7 +17,8 @@ Thanks to [**Barry Clark**](https://www.barryclark.com) and his wonderful [**Jek
 
 ## Tooling
 
-- Install deps: `bundle install` and `npm install`
+- Versions: Ruby in `.ruby-version`, Node.js in `.nvmrc`
+- Install deps: `bundle install` and `npm ci`
 - Lint/format: `npm run lint:md`, `npm run lint:scss`, `npm run lint:js`, `npm run format`
 - Build: `npm run test:site` (runs `bundle exec jekyll build`)
 - Serve locally: `bundle exec jekyll serve [--drafts]`
