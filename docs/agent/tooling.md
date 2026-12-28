@@ -135,3 +135,4 @@ Before committing:
 | Missing image                 | Verify R2 upload; check URL path                 |
 | MathJax not rendering         | Add `mathjax: true` to front matter              |
 | Plotly chart not loading      | Add `jquery: true` and verify `data-include` URL |
+| Formulas in a post stay raw   | See the MathJax note in `content.md`             |
