@@ -66,6 +66,7 @@ dig CNAME _acme-challenge.hummat.com +short
 
 - Netlify watches the `netlify` branch
 - On push: runs `bundle exec jekyll build`, deploys to Netlify CDN
+- Ruby and Node.js versions come from `.ruby-version` and `.nvmrc`
 - Config: `netlify.toml` (build command, headers, redirects)
 - PR previews: automatic deploy previews on PRs to `netlify`
 

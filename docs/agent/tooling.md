@@ -1,5 +1,14 @@
 # Tooling
 
+## Versions
+
+- Ruby: `.ruby-version` (read by Netlify and CI)
+- Node.js: `.nvmrc` (read by Netlify and CI)
+
+On Arch, `sudo pacman -S --needed ruby ruby-bundler ruby-erb base-devel` covers Ruby (Arch packages `erb`
+separately and Jekyll fails to load without it). Keep gems out of the system directories with
+`bundle config set --global path ~/.local/share/bundle`.
+
 ## Build & Serve
 
 ```bash
@@ -54,18 +63,16 @@ Linting scope notes:
 
 ## Pre-commit Hooks
 
-The repo uses `core.hooksPath = .githooks/`. On every commit:
+The hook lives in `.githooks/pre-commit`. On every commit:
 
 1. **lint-staged** runs linters on staged files only (fast feedback)
 2. **R2 upload** pushes staged files in `_assets/` to Cloudflare R2 (`R2_UPLOAD_ALL=1` opt-in uploads all)
 
-To set up hooks after cloning:
-
-```bash
-git config core.hooksPath .githooks
-```
+No per-repo setup is needed: the global `core.hooksPath` from the dotfiles repo chains to `.githooks/`. Do **not** run `git config core.hooksPath .githooks` (see `ASSETS.md` for why).
 
 lint-staged config lives in `package.json` under the `"lint-staged"` key. It runs markdownlint, stylelint, eslint, and prettier on the relevant staged file types.
+
+Prettier is pinned to `~3.8`: 3.9 and later want to reformat existing posts.
 
 ## CI Workflow
 
@@ -129,3 +136,4 @@ Before committing:
 | MathJax not rendering               | Add `mathjax: true` to front matter                                                                        |
 | Plotly chart not loading            | Add `jquery: true` and verify `data-include` URL                                                           |
 | Draft link 404s after editing draft | Draft dates come from file mtime, so `touch`/re-save changes the draft URL. Verify the link after editing. |
+| Formulas in a post stay raw         | See the MathJax note in `content.md`                                                                       |

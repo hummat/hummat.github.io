@@ -26,6 +26,10 @@ banner: https://assets.hummat.com/images/my-banner.jpg
 <div data-include="https://assets.hummat.com/figures/my-plot.html"></div>
 ```
 
+## Replacing Files
+
+**A replaced file keeps showing its old version.** Assets are sent with `max-age=31536000`, so Cloudflare and browsers keep them for up to a year. Upload the new version under a new name and change the URL in the post.
+
 ## Adding New Files
 
 ### Automated (via Git Hook)

@@ -47,7 +47,7 @@ It’s the probability distribution of Lucy’s exact location _given_ she’s o
 
 If we belief that Lucy is somewhere in the middle of the ship _if_ she in fact is on it, we could write it like this, $p(20\leq e\leq30\vert \mathrm{ship})=0.8$ but because this looks daunting lets call it $p(\mathrm{middle}\vert \mathrm{ship})$ instead.
 
-<div data-include="https://assets.hummat.com/figures/ship_1dgauss.html"></div>
+<iframe src="https://assets.hummat.com/figures/ship_1dgauss.html" title="Probability density over Lucy's position along the ship" width="100%" height="720"></iframe>
 
 The red line is called a _probability density function_ and it describes our continuous probability distribution $p(e\vert\mathrm{ship})$. If the area under the curve between $e=20$ and $e=30$ is Lucys probability to be in the middle of the ship, what’s on the vertical axis then, you might think? It’s where the _density_ comes into play. Like with a physical object, where the mass is determined by its volume and density[^2], so is _probability mass_ determined by its area (in 2D) or volume (in 3D)[^3] and its density on the vertical axis.
 
@@ -87,7 +87,7 @@ Because the ship is longer than wide, there are more possible locations for Lucy
 
 [^6]: If we had another, albeit less reasonable, belief about Lucys location, the distribution could of course look very different, e.g. wider in $e_y$ than in $e_x$ direction. You can think about what this would mean.
 
-<div data-include="https://assets.hummat.com/figures/ship_2dgauss.html"></div>
+<iframe src="https://assets.hummat.com/figures/ship_2dgauss.html" title="Probability density over Lucy's position on the ship, seen from above" width="100%" height="370"></iframe>
 
 Yellow signifies likely areas while purple values are unlikely.[^7] The lines connect coordinates of equal density, just as the lines on a map connect coordinates of equal altitude. Try rotating the figure to get a better understanding.
 
