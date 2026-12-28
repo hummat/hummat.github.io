@@ -61,6 +61,17 @@ image: https://assets.hummat.com/images/thumb.png # thumbnail
 
 4. Enable in front matter: `jquery: true`
 
+**A figure can switch off the formulas of the whole post.** `write_html(include_mathjax="cdn")` puts MathJax 2 into the figure, and `data-include` runs it in the page, where it replaces the site's MathJax 4. Use plain text or Unicode labels (`⊗`, `eₓ`). If a figure needs LaTeX labels, embed it in a frame instead, about 20 px taller than the figure:
+
+```html
+<iframe
+  src="https://assets.hummat.com/figures/chart.html"
+  title="What the chart shows"
+  width="100%"
+  height="720"
+></iframe>
+```
+
 ### Math (LaTeX)
 
 Enable with `mathjax: true`, then use:
